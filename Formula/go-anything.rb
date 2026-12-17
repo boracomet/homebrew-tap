@@ -34,4 +34,3 @@ class GoAnything < Formula
     assert_equal "go-anything #{version}", shell_output("#{bin}/go-anything --version").strip
   end
 end
-# Updated by .github/workflows/go-anything.yml
