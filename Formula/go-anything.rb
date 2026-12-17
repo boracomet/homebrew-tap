@@ -1,28 +1,28 @@
 class GoAnything < Formula
   desc "Migrate apps to Go one piece at a time, checked against recorded behavior"
   homepage "https://github.com/boracomet/go-anything"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/boracomet/go-anything/releases/download/v0.4.0/go-anything-v0.4.0-darwin-arm64.tar.gz"
-      sha256 "75e27a1c89c5e10215d23a48b0176d27e903f3d7dd94a1f2012b7a8d91714abf"
+      url "https://github.com/boracomet/go-anything/releases/download/v0.4.1/go-anything-v0.4.1-darwin-arm64.tar.gz"
+      sha256 "0787b1542d9ec7477eb38e4e502d2e87c2cb1adee0002eaafab310be4e1c721e"
     end
     on_intel do
-      url "https://github.com/boracomet/go-anything/releases/download/v0.4.0/go-anything-v0.4.0-darwin-x64.tar.gz"
-      sha256 "ab82c97769de63fbeea3702e51ef023adfbf65cb331831a43fd0cfbe84b2424f"
+      url "https://github.com/boracomet/go-anything/releases/download/v0.4.1/go-anything-v0.4.1-darwin-x64.tar.gz"
+      sha256 "c35ce98d1cf8137fdf0a192df6db6c03a34853d8397fb868590d532adb8fe0cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/boracomet/go-anything/releases/download/v0.4.0/go-anything-v0.4.0-linux-arm64.tar.gz"
-      sha256 "08abc837b18f6fff0b0fa6c13d9fd330df0427028a2af6c8dab21346abd35a91"
+      url "https://github.com/boracomet/go-anything/releases/download/v0.4.1/go-anything-v0.4.1-linux-arm64.tar.gz"
+      sha256 "aa06437ab32ab7c4b831ec9476bdca3df514cb665ec658e9a17e380c89f55e81"
     end
     on_intel do
-      url "https://github.com/boracomet/go-anything/releases/download/v0.4.0/go-anything-v0.4.0-linux-x64.tar.gz"
-      sha256 "ef2b81f14b78fcb0e67e968a712993c93217fd6a90b6ed7806d03e03b3d38b12"
+      url "https://github.com/boracomet/go-anything/releases/download/v0.4.1/go-anything-v0.4.1-linux-x64.tar.gz"
+      sha256 "3516693573da342b16acdf34934e03fba96e7591472c543987923ed572a8de2b"
     end
   end
 
